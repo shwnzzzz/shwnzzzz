@@ -308,7 +308,7 @@ Tecnologia, design e desenvolvimento em constante evolução.
 <br><br>
 
 <a href="https://shwnzzzz.github.io/Shwdevs.com/">
-<img width="85%" src="https://raw.githubusercontent.com/shwnzzzz/Shwdevs.com/main/Shwdevs.com.png" alt="ShwDevs Portfolio"/>
+<img width="85%" src="https://ibb.co/99ngcL0m" alt="ShwDevs Portfolio"/>
 </a>
 
 <br><br>
