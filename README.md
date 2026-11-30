@@ -117,7 +117,7 @@ Agenda, produtividade, organização pessoal e controle financeiro em um único 
 
 <samp>SHWDEVS® — DIGITAL PROJECTS COLLECTION</samp>
 
-<br><br>
+<br>
 
 <table>
 <tr>
@@ -157,7 +157,7 @@ Dashboard financeiro para controle de movimentações, despesas e metas.
 
 <br><br>
 
-<a href="https://shwnzzzz.github.io/NexoraFinance-ProjectShw/"><img src="https://img.shields.io/badge/VISUALIZAR-007BFF?style=flat-square"/></a>
+<a href="https://nexorafinance-six.vercel.app/"><img src="https://img.shields.io/badge/VISUALIZAR-007BFF?style=flat-square"/></a>
 <a href="https://github.com/shwnzzzz/NexoraFinance-ProjectShw"><img src="https://img.shields.io/badge/CODE-101C35?style=flat-square&logo=github"/></a>
 
 </td>
@@ -268,8 +268,6 @@ Loja virtual de tênis esportivos com experiência interativa em 3D.
 
 <br><br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=shwnzzzz&bg_color=0D172A&color=38BDF8&line=007BFF&point=FFFFFF&area=true&area_color=007BFF&hide_border=true&radius=12"/>
-
 </div>
 
 ---
@@ -305,15 +303,9 @@ Formação acadêmica em andamento.
 
 Tecnologia, design e desenvolvimento em constante evolução.
 
-<br><br>
+<br>
 
-<a href="https://shwnzzzz.github.io/Shwdevs.com/">
-<img width="85%" src="https://ibb.co/99ngcL0m" alt="ShwDevs Portfolio"/>
-</a>
-
-<br><br>
-
-<a href="https://www.linkedin.com/in/gustavo-leal-b8183a264/"><img src="https://img.shields.io/badge/LET'S%20CONNECT-007BFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://shwnzzzz.github.io/Shwdevs.com/"><img src="https://img.shields.io/badge/Portfólio%20-007BFF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 <br><br>
 
